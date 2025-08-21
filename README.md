@@ -73,6 +73,9 @@ The SQLite database contains a `wechat_links` table with the following columns:
 - `content`: Full article content
 - `wechat_id`: Source WeChat account ID
 - `tag`: Content classification tag
+- `Structure`: AI-generated structural analysis
+- `Emotions`: AI-generated sentiment and emotional impact analysis
+- `one_sentence`: AI-generated comprehensive summary
 
 ## Content Categories
 
